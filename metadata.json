@@ -1,0 +1,6 @@
+{
+  "name": "Academic Mentor & Study Planner",
+  "description": "An interactive study roadmap, daily 6-hour scheduler, resource directory, and AI academic mentor for diploma/polytechnic students preparing for AI, Machine Learning, Web Development, and GATE exam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
